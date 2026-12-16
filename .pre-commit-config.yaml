@@ -16,7 +16,7 @@ repos:
       - id: detect-private-key
 
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.49.1
+    rev: v0.50.1
     hooks:
       - id: markdownlint
         args: ["--disable", "MD013"]
@@ -25,7 +25,7 @@ repos:
 
   # Runs hadolint in Docker. Without Docker, commit with SKIP=hadolint-docker; CI runs it.
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint-docker
         # The upstream hook runs the untagged (latest) image; pin it to the rev, by digest.
@@ -33,7 +33,7 @@ repos:
         entry: ghcr.io/hadolint/hadolint:v2.15.1@sha256:32dac94127fd60b7b7e3fbfc65e1383b9b5e25c9bfd7b8536de7a539fe68a12d hadolint
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.1
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: ["--fix"]
